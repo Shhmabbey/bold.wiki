@@ -29,6 +29,7 @@
 | `id`           | integer   | not null, primary key |
 | `title`        | string    | not null              |
 | `description`  | string    | not null              |
+| `category`     | string    | not null              |
 | `size`         | integer   | not null              |
 | `color`        | string    | not null              |
 | `price`        | integer   | not null              |
@@ -51,6 +52,7 @@
 | `product_id`  | integer   | foreign key, indexed  |
 
 * index on **`title`**, unique: true 
+* index on **`rating`**, unique: true 
 * index on **`user_id`**, unique: true 
 * index on **`product_id`**, unique: true 
 * **`user_id`** foreign key referencing **`reviews`** table primary key
