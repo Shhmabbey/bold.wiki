@@ -1,0 +1,58 @@
+## **`users`**
+
+|   column name     |   data type |         details       |
+|:-----------------:|:-----------:|:---------------------:|
+| `id`              | integer     | not null, primary key |
+| `email`           | string      | not null              |
+| `password_digest` | string      | not null              |
+| `session_token`   | bigInt      | not null, indexed     |
+
+* index on **`username`**, unique: true 
+* index on **`session_token`**, unique: true 
+***
+
+## **`carts`**
+
+|  column name | data type | details               |
+|:------------:|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, foreign key |
+
+* index on **`user_id`**, unique: true 
+* **`user_id`** foreign key referencing **`user`** table primary key
+***
+
+## **`products`**
+
+|   column name  | data type |        details        |
+|:--------------:|:---------:|:---------------------:|
+| `id`           | integer   | not null, primary key |
+| `title`        | string    | not null              |
+| `description`  | string    | not null              |
+| `size`         | integer   | not null              |
+| `color`        | string    | not null              |
+| `price`        | integer   | not null              |
+| `cart_id`      | integer   | foreign key, indexed  |
+
+
+* index on **`cart_id`**, unique: true 
+* **`cart_id`** foreign key referencing **`carts`** table primary key
+***
+
+## **`reviews`**
+
+|  column name  | data type |        details        |
+|:-------------:|:---------:|:---------------------:|
+| `id`          | integer   | not null, primary key |
+| `title`       | string    | not null              |
+| `body`        | text      | not null              |
+| `rating`      | integer   | not null              |
+| `user_id`     | integer   | foreign key, indexed  |
+| `product_id`  | integer   | foreign key, indexed  |
+
+* index on **`title`**, unique: true 
+* index on **`user_id`**, unique: true 
+* index on **`product_id`**, unique: true 
+* **`user_id`** foreign key referencing **`reviews`** table primary key
+* **`product_id`** foreign key referencing **`products`** table primary key
+***
