@@ -10,6 +10,7 @@
     * CartIndexItem
 * /products
   * ProductsIndex
+    * ProductsIndexItem
 * /products/:id
   * ProductsShow
     * ProductsShowItem
