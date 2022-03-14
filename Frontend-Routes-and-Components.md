@@ -1,18 +1,17 @@
 * /
   * Homepage
-    * NavigationBar - links to /shoes, /cart, /account
-* /account
-    * AccountForms
+    * NavigationBar
+* /users
+    * UserForms
       * LoginForm
       * SignUpForm
-* /cart/:id
+* /carts/:id
   * CartIndex
     * CartIndexItem
 * /products
-  * ShoeIndexContainer
-  * ShoeIndex
-    * ShoeIndexItem - links to ShoeShow
-* /product/:id
-  * ProductShow
-    * ReviewIndex
-    * ReviewForm
+  * ProductsIndex
+* /products/:id
+  * ProductsShow
+    * ProductsShowItem
+      * ReviewsIndex
+      * ReviewForm
