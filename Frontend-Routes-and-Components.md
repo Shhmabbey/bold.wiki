@@ -1,18 +1,18 @@
-* /
-  * Homepage
-    * NavigationBar
-* /users
-    * UserForms
-      * LoginForm
-      * SignUpForm
-* /carts/:id
-  * CartIndex
-    * CartIndexItem
-* /products
-  * ProductsIndex
-    * ProductsIndexItem
-* /products/:id
-  * ProductsShow
-    * ProductsShowItem
-      * ReviewsIndex
-      * ReviewForm
+* `/`
+  * `Homepage`
+    * `NavigationBar`
+* `/users`
+    * `UserForms`
+      * `LoginForm`
+      * `SignUpForm`
+* `/carts/:id`
+  * `CartIndex`
+    * `CartIndexItem`
+* `/products`
+  * `ProductsIndex`
+    * `ProductsIndexItem`
+* `/products/:id`
+  * `ProductsShow`
+    * `ProductsShowItem`
+      * `ReviewsIndex`
+      * `ReviewForm`
