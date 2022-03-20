@@ -48,13 +48,11 @@
 | `title`       | string    | not null              |
 | `body`        | text      | not null              |
 | `rating`      | integer   | not null              |
-| `user_id`     | integer   | foreign key, indexed  |
+| `helpful`     | integer   | not null              |
+| `reviewer_id` | integer   | foreign key, indexed  |
 | `product_id`  | integer   | foreign key, indexed  |
-
-* index on **`title`**, unique: true 
-* index on **`rating`**, unique: true 
-* index on **`user_id`**, unique: true 
-* index on **`product_id`**, unique: true 
-* **`user_id`** foreign key referencing **`reviews`** table primary key
+ 
+* index on **`[product_id, reviewer_id]`**, unique: true 
+* **`reviewer_id`** foreign key referencing **`users`** table primary key
 * **`product_id`** foreign key referencing **`products`** table primary key
 ***
