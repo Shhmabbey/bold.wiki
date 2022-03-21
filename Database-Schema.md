@@ -32,12 +32,15 @@
 | `category`     | string    | not null              |
 | `size`         | integer   | not null              |
 | `color`        | string    | not null              |
-| `price`        | integer   | not null              |
+| `price`        | decimal   | not null              |
 | `cart_id`      | integer   | foreign key, indexed  |
+| `category_id`  | integer   | foreign key, indexed  |
 
-
+* index on **`title`**, unique: true 
 * index on **`cart_id`**, unique: true 
+* index on **`category_id`**, unique: true 
 * **`cart_id`** foreign key referencing **`carts`** table primary key
+* **`category_id`** foreign key referencing **`categories`** table primary key
 ***
 
 ## **`reviews`**
