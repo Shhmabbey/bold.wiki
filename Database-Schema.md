@@ -30,18 +30,34 @@
 | `title`        | string    | not null              |
 | `description`  | string    | not null              |
 | `category`     | string    | not null              |
-| `size`         | integer   | not null              |
-| `color`        | string    | not null              |
+| `size`         | string    |                       |
+| `style`        | string    |                       |
 | `price`        | decimal   | not null              |
+| `stock`        | integer   | not null              |
 | `cart_id`      | integer   | foreign key, indexed  |
 | `category_id`  | integer   | foreign key, indexed  |
 
 * index on **`title`**, unique: true 
-* index on **`cart_id`**, unique: true 
 * index on **`category_id`**, unique: true 
-* **`cart_id`** foreign key referencing **`carts`** table primary key
 * **`category_id`** foreign key referencing **`categories`** table primary key
 ***
+
+
+## **`cart_products`**
+
+|   column name  | data type |        details        |
+|:--------------:|:---------:|:---------------------:|
+| `quantity`     | integer   | not null              |
+| `cart_id`      | integer   | foreign key, indexed  |
+| `product_id`   | integer   | foreign key, indexed  |
+
+
+* index on **`cart_id`**, unique: true
+* index on **`product_id`**, unique: true 
+* **`cart_id`** foreign key referencing **`carts`** table primary key
+* **`product_id`** foreign key referencing **`products`** table primary key
+***
+
 
 ## **`reviews`**
 
