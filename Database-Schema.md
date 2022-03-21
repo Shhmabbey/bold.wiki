@@ -79,7 +79,7 @@
 |   column name     |   data type |         details       |
 |:-----------------:|:-----------:|:---------------------:|
 | `id`              | integer     | not null, primary key |
-| `title`           | string      | not null              |
+| `title`           | integer     | not null, indexed     |
 | `category_id`     | string      | foreign key, indexed  |
 
 * index on **`category_id`**, unique: true 
