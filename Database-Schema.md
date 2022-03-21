@@ -73,3 +73,15 @@
 * **`reviewer_id`** foreign key referencing **`users`** table primary key
 * **`product_id`** foreign key referencing **`products`** table primary key
 ***
+
+## **`categories`**
+
+|   column name     |   data type |         details       |
+|:-----------------:|:-----------:|:---------------------:|
+| `id`              | integer     | not null, primary key |
+| `title`           | string      | not null              |
+| `category_id`     | string      | foreign key, indexed  |
+
+* index on **`category_id`**, unique: true 
+* **`category_id`** foreign key referencing **`categories`** table primary key
+***
