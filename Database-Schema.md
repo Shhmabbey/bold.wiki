@@ -29,16 +29,14 @@
 | `id`           | integer   | not null, primary key |
 | `title`        | string    | not null              |
 | `description`  | string    | not null              |
-| `category`     | string    | not null              |
 | `size`         | string    |                       |
 | `style`        | string    |                       |
 | `price`        | decimal   | not null              |
 | `stock`        | integer   | not null              |
-| `cart_id`      | integer   | foreign key, indexed  |
 | `category_id`  | integer   | foreign key, indexed  |
 
 * index on **`title`**, unique: true 
-* index on **`category_id`**, unique: true 
+* index on **`category_id`**
 * **`category_id`** foreign key referencing **`categories`** table primary key
 ***
 
