@@ -11,8 +11,8 @@
 * Users can view a reviews for a given product
 ## **5. Product Category Drop Down (3/23/2022, 3 days)**
 * Users can view products based on product category using drop down
-## **6. Cart (3/23/2022, 3 days)**
-* Users can add products to cart
-* Users can change quantity of products
+## **6. Search Bar (3/23/2022, 3 days)**
+* Users can Search by Category
+* Users can Search by Product name
 
 ## **7. Production README(3/24/2022, 1 day)**
