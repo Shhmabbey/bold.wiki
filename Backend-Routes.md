@@ -15,14 +15,14 @@
 * `GET /api/products/:id` - One product
 
 **`carts`**
-* `GET /api/users/:userId/carts/:cartId` - One cart
-* `POST /api/users/:userId/carts` - Add cart
+* `GET /api/users/:user_id/carts/:cart_id` - One cart
+* `POST /api/users/:user_id/carts` - Add cart
 
 **`cart products`**
-* `GET /api/carts/:cartId/cart_products/` - All cart items
-* `GET /api/carts/:cartId/cart_products/:cartProductId` - One cart item
-* `PATCH /api/carts/:cartId/cart_products/:cartProductId` - Update quantity of cart item
-* `DELETE /api/carts/:cartId/cart_products/:cartProductId` - Remove cart item
+* `GET /api/carts/:cart_id/cart_products/` - All cart items
+* `GET /api/carts/:cart_id/cart_products/:cart_product_id` - One cart item
+* `PATCH /api/carts/:cart_id/cart_products/:cart_product_id` - Update quantity of cart item
+* `DELETE /api/carts/:cart_id/cart_products/:cart_product_d` - Remove cart item
 
 **`reviews`**
 * `POST /api/reviews` - Add review
