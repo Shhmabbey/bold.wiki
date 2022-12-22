@@ -7,7 +7,7 @@
 | `password_digest` | string      | not null              |
 | `session_token`   | bigInt      | not null, indexed     |
 
-* index on **`username`**, unique: true 
+* index on **`email`**, unique: true 
 * index on **`session_token`**, unique: true 
 ***
 
